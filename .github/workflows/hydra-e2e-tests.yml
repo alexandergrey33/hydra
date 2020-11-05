@@ -1,5 +1,5 @@
 name: hydra-e2e-tests
-on: [push, pull_request]
+on: [pull_request]
   
 jobs:
   run_e2e_tests:
