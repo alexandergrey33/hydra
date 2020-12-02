@@ -3,9 +3,10 @@
   "version": "1.0.0",
   "description": "GraphQL server and Substrate indexer. Generated with \u2665 by Hydra-CLI",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "yarn clean && yarn codegen:all",
+    "lint": "echo \"Skippinng\"",
     "clean": "rm -rf ./generated",
-    "processor:start": "(cd ./generated/hydra-processor && yarn && DEBUG=${DEBUG} yarn start:processor)",
+    "processor:start": "(cd ./generated/hydra-processor && yarn && DEBUG=${DEBUG} yarn start)",
     "server:start:dev": "(cd ./generated/graphql-server && yarn start:dev)",
     "server:start:prod": "(cd ./generated/graphql-server && yarn start:prod)",
     "configure": "(cd ./generated/graphql-server && yarn config:dev)",
@@ -32,8 +33,8 @@
   },
   "devDependencies": {
     "@dzlzv/hydra-cli": "{{{hydraVersion}}}",
-    "@dzlzv/hydra-common": "{{{hydraCommonVersion}}}",
-    "@dzlzv/hydra-db-utils": "{{{hydraDbUtilsVersion}}}",
-    "@dzlzv/hydra-processor": "{{{hydraProcessorVersion}}}"
+    "@dzlzv/hydra-common": "^{{{hydraCommonVersion}}}",
+    "@dzlzv/hydra-db-utils": "^{{{hydraDbUtilsVersion}}}",
+    "@dzlzv/hydra-processor": "^{{{hydraProcessorVersion}}}"
   }
 }
